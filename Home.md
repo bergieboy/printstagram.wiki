@@ -2,4 +2,5 @@ Welcome to the printsagram wiki!
 
 # Printstagram Design Documents
 
-* [My MVP List](https://github.com/bergieboy/printsagram/wiki/My-MVP-List)
+* [MVP List](https://github.com/bergieboy/printsagram/wiki/My-MVP-List)
+* [Component Hierarchy](https://github.com/bergieboy/printsagram/wiki/Component-Hierarchy)
