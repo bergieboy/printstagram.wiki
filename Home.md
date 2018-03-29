@@ -5,3 +5,4 @@ Welcome to the printsagram wiki!
 * [MVP List](https://github.com/bergieboy/printsagram/wiki/My-MVP-List)
 * [Component Hierarchy](https://github.com/bergieboy/printsagram/wiki/Component-Hierarchy)
 * [Sample State](https://github.com/bergieboy/printsagram/wiki/Sample-State)
+* [routes](https://github.com/bergieboy/printsagram/wiki/Routes)
