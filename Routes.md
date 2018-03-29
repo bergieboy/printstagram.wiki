@@ -14,7 +14,7 @@
   * `GET /api/photos` - returns relevant photos (filtered by data/params)
   * `GET /api/photos/:id` - returns photo
   * `POST /api/photos` - creates a photo
-  * `PATCH /api/photos/:id` - edit a chirp
+  * `PATCH /api/photos/:id` - edit a photo
   * `DELETE /api/photos/:id` - remove a photo
 ### `comments`
   * `POST /api/photos/:photo_id/comment` - creates a comment on a photo
