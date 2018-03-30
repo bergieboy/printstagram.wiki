@@ -27,7 +27,7 @@
         * PhotoIndexItem
         * State: photos[:id], users[:id]
 
-  * PhotoShowContainer + PhotoShow (Modal on Feed or Profile Page)
+  * PhotoShowContainer + PhotoShow (Modal on Profile Page ONLY)
     * Photos, Comments, and Likes
     * Route: /#/photos/:photoId
     * State: photos[:id], users[:id], comments[:id], likes[:id]
