@@ -10,7 +10,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* 'img_url' is the users profile picture
+* `img_url` is the users profile picture
 
 ## Photos
 | column name  | data type | details                        |
