@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | iteger    | not null, primary key     |
@@ -12,7 +12,17 @@
 
 * `img_url` is the users profile picture
 
-## Photos
+## `user_followers`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `follower_id` | integer   | not null, indexed, foreign key |
+
+* `user_id` references a user
+* `follower_id` references a user
+
+## `photos`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
@@ -24,7 +34,7 @@
 
 * `author_id` references the user
 
-## Likes
+## `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
@@ -36,7 +46,7 @@
 * `user_id` references a user
 * `photo_id` references a photo
 
-## Comments
+## `comments`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
