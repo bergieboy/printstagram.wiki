@@ -27,7 +27,7 @@
     * State: photos, users
       * Components:
         * PhotoIndexItem
-        * State: photos[:id], users[:id]
+        * State: photos[:id], users[:id], user_followers[:id]
 
 ![Users's Profile](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/profile.png)
 
