@@ -33,7 +33,7 @@
 
   * AddPhotoContainer (Modal on Profile Page ONLY)
     * Add Photo Form
-    * Route: /#/photos/:photoId/addphoto
+    * Route: /#/photos/:photoId/new
     * State: photos[:id], users[:id]
 
 ![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
