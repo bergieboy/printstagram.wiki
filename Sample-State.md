@@ -57,19 +57,19 @@
             id: 1,
             username: "bergieboy",
             profileImgUrl: "photo004.svg"
-            likedPhotos: [1, 2, 3]
+            likedPhotoIds: [1, 2, 3]
           }
           2: {
             id: 2,
             username: "lizzie",
             profileImgUrl: "photo005.svg"
-            likedPhotos: [1, 2, 3]
+            likedPhotoIds: [1, 2, 3],
           },
           3: {
             id: 3,
             username: "ssmac",
             profileImgUrl: "photo006.svg"
-            likedPhotos: [1, 2, 3]
+            likedPhotoIds: [1, 2, 3]
           }
         }
       },
