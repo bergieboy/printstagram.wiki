@@ -9,7 +9,7 @@ Printstagram, a Instagram clone, is a social media application that allows users
 3. Photos (04/06/2018, 2 days)
 * Logged in users can upload photos with captions to their profile
 * Users can view photos on their home feed
-* Logged in users can edit/delete photos and captions on photos
+* Logged in users can edit/delete photos
 4. Likes (04/8/2018, 1 days)
 * Logged in users can 'like' photos
 * The like count is displayed for each photo
