@@ -53,17 +53,17 @@
           1: {
             id: 1,
             username: "bergieboy",
-            imgUrl: "photo004.svg"
+            profileImgUrl: "photo004.svg"
           }
           2: {
             id: 2,
             username: "lizzie",
-            imgUrl: "photo005.svg"
+            profileImgUrl: "photo005.svg"
           },
           3: {
             id: 3,
             username: "ssmac",
-            imgUrl: "photo006.svg"
+            profileImgUrl: "photo006.svg"
           }
         }
       },
@@ -77,9 +77,9 @@
       session: {
         // NOTE: This user is not stored in the users slice as well
         // If we do want to store it there, we only need an ID here
-        // For example: `currentUserId: 57`
+        // For example: `currentUserId: 1`
         currentUser: {
-          id: 57,
+          id: 1,
           username: "bergieboy",
           imgUrl: "photo004.svg"
         }
