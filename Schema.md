@@ -11,6 +11,8 @@
 | `updated_at`      | datetime  | not null                  |
 
 * `img_url` is the users profile picture
+* `users` have many `photos`
+* `users` have many `followers`
 
 ## `user_followers`
 | column name   | data type | details                        |
@@ -33,6 +35,7 @@
 | `updated_at` | datetime  | not null                       |
 
 * `author_id` references the user
+* `photo` belongs to a `user`
 
 ## `likes`
 | column name  | data type | details                        |
