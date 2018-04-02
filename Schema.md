@@ -10,6 +10,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+* 'img_url' is the users profile picture
+
 ## Photos
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -20,6 +22,8 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* `author_id` references the user
+
 ## Likes
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -28,6 +32,9 @@
 | `photo_id`   | string    | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* `user_id` references a user
+* `photo_id` references a photo
 
 ## Comments
 | column name  | data type | details                        |
@@ -38,3 +45,6 @@
 | `body`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* `user_id` references a user
+* `photo_id` references a photo
