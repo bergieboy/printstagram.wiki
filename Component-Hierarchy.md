@@ -20,6 +20,8 @@
         * PhotoIndexItem
         * State: photos[:id], users[:id], comments[:id], likes[:id]
 
+![User's Feed](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/feed.png)
+
   * ProfileIndexContainer + PhotoIndex (Profile Page)
     * Route: /#/users/:userId
     * State: photos, users
@@ -27,10 +29,21 @@
         * PhotoIndexItem
         * State: photos[:id], users[:id]
 
+![Users's Profile](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/profile.png)
+
+  * AddPhotoContainer (Modal on Profile Page ONLY)
+    * Add Photo Form
+    * Route: /#/photos/:photoId/addphoto
+    * State: photos[:id], users[:id]
+
+![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
+
   * PhotoShowContainer + PhotoShow (Modal on Profile Page ONLY)
     * Photos, Comments, and Likes
     * Route: /#/photos/:photoId
     * State: photos[:id], users[:id], comments[:id], likes[:id]
+
+![Photo Show](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/photo_show_modal.png)
 
 ## Session
   * Login Modal
@@ -38,10 +51,4 @@
     * Route: /#/login and /#/signup
     * State: errors.login
 
-## SearchUsers
-  * UserSearchIndexContainer + UserSearchIndex
-  * Route: /#/
-  * State: ui
-  * Components:
-    * UserSearchIndexItem
-    * State: none (will be made with separate ajax)
+![Session View](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/session.png)
