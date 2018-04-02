@@ -19,6 +19,8 @@
 ### `comments`
   * `POST /api/photos/:photo_id/comment` - creates a comment on a photo
   * `DELETE /api/comments/:id/` - remove a comment from a photo (photo author and comment author can remove comment)
+  * Note: likes does not include a GET route because we will have these routes render the api/photos/show.json.jbuilder view.
+
 ### `likes`
   * `POST /api/photos/:photo_id/likes` - like a photo
   * `DELETE /api/photos/:photo_id/likes` - unlike a photo
