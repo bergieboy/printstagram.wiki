@@ -7,7 +7,8 @@
             id: 1,
             imageUrl: "photo001.svg",
             authorId: 1,
-            likes: 240,
+            likesCount: 240,
+            userLikes: [1, 2, 3],
             // currentUserLikes allows us to know whether to post or delete a user's like!
             currentUserLikes: false
           },
@@ -15,14 +16,16 @@
             id: 2,
             imageUrl: "photo002.svg",
             authorId: 1,
-            likes: 123,
+            likesCount: 123,
+            userLikes: [1, 2, 3],
             currentUserLikes: false
           },
           3: {
             id: 3,
             imageUrl: "photo003.svg",
             authorId: 3,
-            likes: 60,
+            likesCount: 60,
+            userLikes: [1, 2, 3],
             currentUserLikes: true
           }
         },
@@ -54,16 +57,19 @@
             id: 1,
             username: "bergieboy",
             profileImgUrl: "photo004.svg"
+            likedPhotos: [1, 2, 3]
           }
           2: {
             id: 2,
             username: "lizzie",
             profileImgUrl: "photo005.svg"
+            likedPhotos: [1, 2, 3]
           },
           3: {
             id: 3,
             username: "ssmac",
             profileImgUrl: "photo006.svg"
+            likedPhotos: [1, 2, 3]
           }
         }
       },
