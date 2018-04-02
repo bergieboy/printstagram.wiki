@@ -1,6 +1,6 @@
 # Sample State
-
-    `{
+```javascript
+    {
       entities: {
         photos: {
           1: {
@@ -90,4 +90,5 @@
           imgUrl: "photo004.svg"
         }
       }
-    }`
+    }
+```
