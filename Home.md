@@ -8,4 +8,4 @@ Welcome to the printsagram wiki!
 * [Routes](https://github.com/bergieboy/printsagram/wiki/Routes)
 * [Schema](https://github.com/bergieboy/printsagram/wiki/Schema)
 
-* [Live Demo!](https://)
+[Live Demo!](https://)
