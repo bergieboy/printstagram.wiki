@@ -32,13 +32,16 @@
 ![Users's Profile](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/profile.png)
 
   * PhotoFormContainer (Modal on Profile Page ONLY)
+    * State: photos[:id], users[:id], comments[:id] (for editing caption ONLY if current_user is author of first comment)
     * Add Photo Form
       * Route: /#/photos/new
-    * Edit Photo Form
-      * Route: /#/photos/edit
-    * State: photos[:id], users[:id], comments[:id] (for editing caption ONLY if current_user is author of first comment)
 
 ![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
+
+    * Edit Photo Form
+      * Route: /#/photos/edit
+
+![Edit Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/edit_post.png)
 
   * PhotoShowContainer + PhotoShow (Modal on Profile Page ONLY)
     * Photos, Comments, and Likes
