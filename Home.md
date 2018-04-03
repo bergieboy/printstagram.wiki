@@ -4,7 +4,7 @@ Welcome to the printsagram wiki!
 
 # Printstagram Design Documents
 
-* [MVP List](https://github.com/bergieboy/printsagram/wiki/My-MVP-List)
+* [MVP List](https://github.com/bergieboy/printsagram/wiki/MVP-List)
 * [Component Hierarchy](https://github.com/bergieboy/printsagram/wiki/Component-Hierarchy)
 * [Sample State](https://github.com/bergieboy/printsagram/wiki/Sample-State)
 * [Routes](https://github.com/bergieboy/printsagram/wiki/Routes)
