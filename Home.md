@@ -1,5 +1,7 @@
 Welcome to the printsagram wiki!
 
+[Live Demo!](https://)
+
 # Printstagram Design Documents
 
 * [MVP List](https://github.com/bergieboy/printsagram/wiki/My-MVP-List)
@@ -7,5 +9,3 @@ Welcome to the printsagram wiki!
 * [Sample State](https://github.com/bergieboy/printsagram/wiki/Sample-State)
 * [Routes](https://github.com/bergieboy/printsagram/wiki/Routes)
 * [Schema](https://github.com/bergieboy/printsagram/wiki/Schema)
-
-[Live Demo!](https://)
