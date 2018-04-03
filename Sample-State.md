@@ -60,19 +60,19 @@
             id: 1,
             username: "bergieboy",
             imgUrl: "photo004.svg"
-            followedUsers: [1, 2, 3]
+            followedUsers: [2, 3]
           }
           2: {
             id: 2,
             username: "lizzie",
             imgUrl: "photo005.svg"
-            followedUsers: [1, 2, 3],
+            followedUsers: [1, 3],
           },
           3: {
             id: 3,
             username: "ssmac",
             imgUrl: "photo006.svg"
-            followedUsers: [1, 2, 3]
+            followedUsers: [1, 2]
           }
         }
       },
