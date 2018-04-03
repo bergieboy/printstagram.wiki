@@ -31,10 +31,12 @@
 
 ![Users's Profile](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/profile.png)
 
-  * AddPhotoContainer (Modal on Profile Page ONLY)
+  * PhotoFormContainer (Modal on Profile Page ONLY)
     * Add Photo Form
-    * Route: /#/photos/:photoId/new
-    * State: photos[:id], users[:id]
+      * Route: /#/photos/new
+    * Edit Photo Form
+      * Route: /#/photos/edit
+    * State: photos[:id], users[:id], comments[:id] (for editing caption ONLY if current_user is author of first comment)
 
 ![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
 
