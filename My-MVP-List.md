@@ -19,4 +19,4 @@ Printstagram, a Instagram clone, is a social media application that allows users
 ### 6. Feed and Profile (04/11/2018, 1 day)
 * Users have a private feed of other user's photos
 * Users have a public profile of their own photos
-### 8. Production README (04/13/2018, 0.5 days)
+### 7. Production README (04/13/2018, 0.5 days)
