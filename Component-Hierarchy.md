@@ -41,7 +41,7 @@
     * Edit Photo Form
       * Route: /#/photos/edit
 
-![Edit Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/edit_post.png)
+![Edit Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/edit_post.jpg)
 
   * PhotoShowContainer + PhotoShow (Modal on Profile Page ONLY)
     * Photos, Comments, and Likes
