@@ -48,7 +48,7 @@
 
 * `user_id` references a user
 * `photo_id` references a photo
-* index on `[:chirp_id, :user_id], unique: true`
+* index on `[:photo_id, :user_id], unique: true`
 
 ## `comments`
 | column name  | data type | details                        |
