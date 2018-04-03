@@ -24,7 +24,7 @@
 
 ### `likes`
   * `POST /api/photos/:photo_id/likes` - like a photo
-  * `DELETE /api/photos/:photo_id/likes` - unlike a photo
+  * `DELETE /api/likes/:id` - unlike a photo
   * Note: likes does not include a GET route because we will have these routes render the api/photos/show.json.jbuilder view.
 
 # Frontend Routes
