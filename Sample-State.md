@@ -10,7 +10,8 @@
             likesCount: 240,
             userLikes: [1, 2, 3],
             // currentUserLikes allows us to know whether to post or delete a user's like!
-            currentUserLikes: false
+            currentUserLikes: false,
+            commentIds: [1, 2, 3]
           },
           2: {
             id: 2,
@@ -18,7 +19,8 @@
             authorId: 1,
             likesCount: 123,
             userLikes: [1, 2, 3],
-            currentUserLikes: false
+            currentUserLikes: false,
+            commentIds: [1, 2, 3]
           },
           3: {
             id: 3,
@@ -26,7 +28,8 @@
             authorId: 3,
             likesCount: 60,
             userLikes: [1, 2, 3],
-            currentUserLikes: true
+            currentUserLikes: true,
+            commentIds: [1, 2, 3]
           }
         },
         comments: {
@@ -57,19 +60,19 @@
             id: 1,
             username: "bergieboy",
             imgUrl: "photo004.svg"
-            likedPhotoIds: [1, 2, 3]
+            followedUsers: [1, 2, 3]
           }
           2: {
             id: 2,
             username: "lizzie",
             imgUrl: "photo005.svg"
-            likedPhotoIds: [1, 2, 3],
+            followedUsers: [1, 2, 3],
           },
           3: {
             id: 3,
             username: "ssmac",
             imgUrl: "photo006.svg"
-            likedPhotoIds: [1, 2, 3]
+            followedUsers: [1, 2, 3]
           }
         }
       },
