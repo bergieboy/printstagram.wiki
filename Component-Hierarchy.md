@@ -35,11 +35,10 @@
     * State: photos[:id], users[:id], comments[:id] (for editing caption ONLY if current_user is author of first comment)
     * Add Photo Form
       * Route: /#/photos/new
-
-![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
-
     * Edit Photo Form
       * Route: /#/photos/edit
+
+![Add Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/add_photo_modal.png)
 
 ![Edit Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/edit_post.jpg)
 
