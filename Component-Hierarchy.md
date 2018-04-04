@@ -1,17 +1,17 @@
 # React Component Hierarchy with Wireframes
 
-* Root 
+* `Root` 
   * App
     * NavBar
     * MainPage
     * Footer
 
-## NavBar 
+## `NavBar` 
   * Components:
     * SessionButtonContainer + SessionButton
        * State: Session
 
-## Photos
+## `Photos`
   * PhotoIndexContainer + PhotoIndex (Users Feed)
     * Photos, Comments, and Likes
     * Route: /#/feed
@@ -49,7 +49,7 @@
 
 ![Photo Show](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/photo_show_modal.png)
 
-## Session
+## `Session`
   * Login Modal
   * SessionFormContainer + SessionForm
     * Route: /#/login and /#/signup
