@@ -12,7 +12,7 @@
        * State: Session
 
 ## `Photos`
-  * PhotoIndexContainer + PhotoIndex (Users Feed)
+  * `PhotoIndexContainer` + `PhotoIndex` (Users Feed)
     * Photos, Comments, and Likes
     * Route: /#/feed
     * State: photos, users
@@ -22,7 +22,7 @@
 
 ![User's Feed](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/feed.png)
 
-  * ProfileIndexContainer + PhotoIndex (Profile Page)
+  * `ProfileIndexContainer` + `PhotoIndex` (Profile Page)
     * Route: /#/users/:userId
     * State: photos, users
       * Components:
@@ -31,7 +31,7 @@
 
 ![Users's Profile](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/profile.png)
 
-  * PhotoFormContainer (Modal on Profile Page ONLY)
+  * `PhotoFormContainer` (Modal on Profile Page ONLY)
     * State: photos[:id], users[:id], comments[:id] (for editing caption ONLY if current_user is author of first comment)
     * Add Photo Form
       * Route: /#/photos/new
@@ -42,7 +42,7 @@
 
 ![Edit Photo Modal](https://github.com/bergieboy/printstagram/blob/master/instagram/app/assets/images/wireframes/edit_post.jpg)
 
-  * PhotoShowContainer + PhotoShow (Modal on Profile Page ONLY)
+  * `PhotoShowContainer` + `PhotoShow` (Modal on Profile Page ONLY)
     * Photos, Comments, and Likes
     * Route: /#/photos/:photoId
     * State: photos[:id], users[:id], comments[:id], likes[:id]
