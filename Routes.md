@@ -14,12 +14,11 @@
   * `GET /api/photos` - returns relevant photos (filtered by data/params)
   * `GET /api/photos/:id` - returns photo
   * `POST /api/photos` - creates a photo
-  * `PATCH /api/photos/:id` - edit a photo
   * `DELETE /api/photos/:id` - remove a photo
 ### `comments`
-  * `POST /api/photos/:photo_id/comment` - creates a comment on a photo
+  * `POST /api/photos/:photo_id/comments` - creates a comment on a photo
+  * `PATCH /api/photos/:photo_id/:comment` - creates a comment on a photo
   * `DELETE /api/comments/:id/` - remove a comment from a photo (photo author and comment author can remove comment)
-  * Note: comments does not include a PATCH route because comments cannot be edited.
   * Note: comments does not include a GET route because we will have these routes render the api/photos/show.json.jbuilder view.
 
 ### `likes`
