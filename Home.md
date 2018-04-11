@@ -1,6 +1,6 @@
 Welcome to the printsagram wiki!
 
-[Live Demo!](https://prinstagramz.herokuapp.com/#/login)
+[Live Demo!](https://printstagramz.herokuapp.com/#/login)
 
 # Printstagram Design Documents
 
