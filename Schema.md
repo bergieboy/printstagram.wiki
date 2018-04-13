@@ -15,7 +15,7 @@
 * `users` have many `photos`
 * `users` have many `followers`
 
-## `user_followers`
+## `user_followers` [BONUS]
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
